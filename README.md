@@ -7,6 +7,7 @@ Daily log of system design concepts — **2 topics every day**, each with concis
 | Day | Date | Topics | Folder |
 | --- | --- | --- | --- |
 | 01 | 2026-12-28 | Load Balancing & Rate Limiting (Token Bucket) | [`Day-01/`](./Day-01/) |
+| 02 | 2026-12-29 | Consistent Hashing & LRU Cache | [`Day-02/`](./Day-02/) |
 
 ## Folder Convention
 
